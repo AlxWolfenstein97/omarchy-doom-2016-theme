@@ -4,13 +4,13 @@ mode = "dark"
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY.
 accent = "#8ACC40"
-selection = "#2B3814"
+selection = "#404C29"
 muted = "#6A6850"
 
-background = "#12100C"
-dark_background = "#0C0A08"
-darker_background = "#100E0A"
-lighter_background = "#221C14"
+background = "#251E16"
+dark_background = "#1B1610"
+darker_background = "#14100C"
+lighter_background = "#3C3123"
 
 foreground = "#F0ECD8"
 dark_foreground = "#8A8660"
@@ -18,7 +18,7 @@ light_foreground = "#D4D0B8"
 bright_foreground = "#FFFFFF"
 
 hyprland_active_border = "rgba(8ACC40ee) rgba(FF6A28ee) 45deg"
-hyprland_inactive_border = "rgba(1A220Caa)"
+hyprland_inactive_border = "rgba(50412Faa)"
 
 red = "#F3928B"
 yellow = "#F9EAAF"
