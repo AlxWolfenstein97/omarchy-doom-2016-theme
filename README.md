@@ -60,6 +60,7 @@ Coming back to it later? Pick **Doom 2016** in **Appearance > Theme**.
 | 5 | A pair of Revenants |
 | 6 | Cacodemons over a ruined arena |
 | 7 | The Slayer in black and white |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark red-hot and burning |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: the picture burns
